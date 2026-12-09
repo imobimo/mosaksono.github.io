@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex Rivera — Personal Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:ital,wght@0,500;0,600;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="site-header">
+    <nav class="container nav-bar">
+      <a href="#home" class="logo">Alex Rivera</a>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Home / Hero Section -->
+    <section id="home" class="hero container">
+      <div class="hero-content">
+        <p class="eyebrow">Product Designer &amp; Strategist</p>
+        <h1>Thoughtful digital experiences built with clarity and purpose.</h1>
+        <p class="lead">
+          I help teams turn complex ideas into intuitive products. Currently based in Seattle, focusing on user-centered design and scalable systems.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Selected Work</a>
+          <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <!-- Replace this SVG with <img src="your-photo.jpg" alt="Alex Rivera"> -->
+        <svg class="placeholder-img portrait" viewBox="0 0 400 460" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Portrait placeholder">
+          <rect width="400" height="460" fill="#EAE2D3" rx="12" />
+          <circle cx="200" cy="175" r="56" fill="#D5C8B4" />
+          <path d="M100 370 C100 295, 300 295, 300 370" fill="#D5C8B4" />
+          <text x="50%" y="425" text-anchor="middle" fill="#7A7267" font-family="Inter, sans-serif" font-size="14">Your Portrait (400×460)</text>
+        </svg>
+      </div>
+    </section>
+
+    <!-- About & Experience Section -->
+    <section id="about" class="section-alt">
+      <div class="container about-grid">
+        <div>
+          <h2>About Me</h2>
+          <p>
+            Over the past six years, I have partnered with startups and established organizations to bridge the gap between business goals and human needs. My approach blends qualitative research, clean interface design, and pragmatic execution.
+          </p>
+          <p>
+            When I’m not at my desk, you’ll find me hiking Pacific Northwest trails, experimenting with pour-over coffee, or reading architecture history.
+          </p>
+        </div>
+
+        <div>
+          <h2>Experience</h2>
+          <div class="timeline">
+            <div class="timeline-item">
+              <span class="timeline-date">2023 — Present</span>
+              <h3>Senior Product Designer · Northstar Labs</h3>
+              <p>Leading end-to-end design for core workflow tools, improving customer onboarding completion by 34%.</p>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-date">2020 — 2023</span>
+              <h3>UX/UI Designer · Cedar &amp; Co.</h3>
+              <p>Designed responsive web applications and maintained a multi-brand component library across 12 product squads.</p>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-date">2018 — 2020</span>
+              <h3>Junior Designer · Studio Alder</h3>
+              <p>Crafted brand identities, editorial layouts, and marketing websites for mission-driven clients.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="container section">
+      <div class="section-heading">
+        <h2>Selected Projects</h2>
+        <p>A few recent highlights spanning product design, research, and front-end systems.</p>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project Card 1 -->
+        <article class="project-card">
+          <svg class="placeholder-img card-img" viewBox="0 0 600 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Project 1 preview">
+            <rect width="600" height="360" fill="#EAE2D3" />
+            <rect x="48" y="48" width="504" height="264" rx="8" fill="#F7F3EB" />
+            <text x="50%" y="52%" text-anchor="middle" fill="#7A7267" font-family="Inter, sans-serif" font-size="16">Project 01 Screenshot</text>
+          </svg>
+          <div class="project-body">
+            <span class="tag">Product Design · 2025</span>
+            <h3>Kinfolk Financial Planner</h3>
+            <p>Redesigned a personal budgeting dashboard to simplify cash-flow forecasting for independent freelancers.</p>
+            <a href="#" class="text-link">Read Case Study &rarr;</a>
+          </div>
+        </article>
+
+        <!-- Project Card 2 -->
+        <article class="project-card">
+          <svg class="placeholder-img card-img" viewBox="0 0 600 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Project 2 preview">
+            <rect width="600" height="360" fill="#E3DAC9" />
+            <circle cx="300" cy="180" r="85" fill="#F7F3EB" />
+            <text x="50%" y="52%" text-anchor="middle" fill="#7A7267" font-family="Inter, sans-serif" font-size="16">Project 02 Screenshot</text>
+          </svg>
+          <div class="project-body">
+            <span class="tag">Design System · 2024</span>
+            <h3>Solstice UI Kit</h3>
+            <p>Built an accessible, warm-toned component library in Figma and CSS tokens adopted by 40+ engineers.</p>
+            <a href="#" class="text-link">View Project &rarr;</a>
+          </div>
+        </article>
+
+        <!-- Project Card 3 -->
+        <article class="project-card">
+          <svg class="placeholder-img card-img" viewBox="0 0 600 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Project 3 preview">
+            <rect width="600" height="360" fill="#EAE2D3" />
+            <rect x="90" y="65" width="420" height="230" rx="8" fill="#F7F3EB" />
+            <text x="50%" y="52%" text-anchor="middle" fill="#7A7267" font-family="Inter, sans-serif" font-size="16">Project 03 Screenshot</text>
+          </svg>
+          <div class="project-body">
+            <span class="tag">Web Experience · 2024</span>
+            <h3>Botanica Field Guide</h3>
+            <p>Interactive web catalog and mobile-first trail companion for Pacific Northwest native flora.</p>
+            <a href="#" class="text-link">Explore Live Site &rarr;</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-alt">
+      <div class="container contact-box">
+        <h2>Let’s Work Together</h2>
+        <p>
+          Whether you have a role in mind, a project to discuss, or just want to say hello, feel free to reach out directly.
+        </p>
+        <a href="mailto:hello@example.com" class="btn btn-primary">hello@example.com</a>
+        <div class="social-links">
+          <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+          <span>&bull;</span>
+          <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+          <span>&bull;</span>
+          <a href="#" target="_blank" rel="noopener">Resume (PDF)</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Alex Rivera. Built with HTML &amp; CSS on GitHub Pages.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
